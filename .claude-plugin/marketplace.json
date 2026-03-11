@@ -1,0 +1,23 @@
+{
+  "name": "moises-skills",
+  "owner": {
+    "name": "Moises Prat",
+    "email": "moises.prat@gmail.com"
+  },
+  "metadata": {
+    "description": "Moises' personal skills for Claude",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "moises-skills",
+      "description": "Personal skills for Moises' projects and workflows",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/prospect-ai",
+        "./skills/ironman-report"
+      ]
+    }
+  ]
+}
