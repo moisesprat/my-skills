@@ -15,8 +15,7 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/prospect-ai",
-        "./skills/ironman-report"
+        "./skills/valuation-models"
       ]
     }
   ]
